@@ -7,12 +7,21 @@ function App() {
   return (
     <div className="container">
 
-      <div className="demo-content">
-
-        {/* Original chatbot search bar appears here */}
+      <header className="demo-header">
         <div
           id="aura-launcher-target"
           className="aura-launcher-target"
+        />
+      </header>
+
+      <main className="demo-content">
+        <Chatbot
+          config={{
+            API_BASE_URL: "https://api.genaitechsol.shop",
+            PROJECT_NAME: "au-bank",
+            HEADER_SELECTOR: "#aura-launcher-target",
+            INLINE_WIDGET: true,
+          }}
         />
 
         {/* Original demo card */}
@@ -23,18 +32,7 @@ function App() {
           </p>
         </div>
 
-      </div>
-
-      {/* Chatbot functionality remains unchanged */}
-      <Chatbot
-        config={{
-          API_BASE_URL: "https://api.genaitechsol.shop",
-          PROJECT_NAME: "au-bank-demo",
-
-          // Correct configuration property
-          HEADER_SELECTOR: "#aura-launcher-target",
-        }}
-      />
+      </main>
 
     </div>
   );
