@@ -8,17 +8,16 @@ function App() {
     <>
       <header id="aura-launcher-target" />
 
-      <Chatbot
-        config={{
-          API_BASE_URL: "https://api.genaitechsol.shop",
-          PROJECT_NAME: "au-bank",
-          HEADER_SELECTOR: "#aura-launcher-target",
-        }}
-      />
-
       <main className="container">
         <div className="demo-content">
-          {/* Original demo card */}
+          <Chatbot
+            config={{
+              API_BASE_URL: "https://api.genaitechsol.shop",
+              PROJECT_NAME: "au-bank",
+              INLINE_WIDGET: true,
+              HEADER_SELECTOR: "#aura-launcher-target",
+            }}
+          />
           <div className="hero">
             <h1>AU Bank Chatbot</h1>
             <p>
