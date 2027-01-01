@@ -20,7 +20,7 @@ function App() {
         <div className="demo-content">
           {/* Original demo card */}
           <div className="hero">
-            <h1></h1>
+            <h1>AU Bank Chatbot</h1>
             <p>
               Welcome to the AI-powered banking assistant.
             </p>
